@@ -1,0 +1,25 @@
+# Operating System files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+Desktop.ini
+.DS_Store
+
+# Arduino / Embedded Build Artifacts
+build/
+*.bin
+*.hex
+*.elf
+*.o
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Sensitive files
+paySlip.pdf
+secrets.h
+*.private.*
